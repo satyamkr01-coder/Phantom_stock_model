@@ -1,0 +1,801 @@
+sku_id,sku_name,category,unit_price,unit_cost,case_pack
+SKU0001,Staples item 0001,Staples,202,144.55,6
+SKU0002,Staples item 0002,Staples,85,65.86,6
+SKU0003,Staples item 0003,Staples,80,60.19,6
+SKU0004,Staples item 0004,Staples,41,31.49,6
+SKU0005,Staples item 0005,Staples,265,190.49,6
+SKU0006,Staples item 0006,Staples,53,39.76,6
+SKU0007,Staples item 0007,Staples,255,190.03,6
+SKU0008,Staples item 0008,Staples,83,54.33,6
+SKU0009,Staples item 0009,Staples,108,84.03,6
+SKU0010,Staples item 0010,Staples,79,54.83,6
+SKU0011,Staples item 0011,Staples,267,200.16,6
+SKU0012,Staples item 0012,Staples,60,39.2,6
+SKU0013,Staples item 0013,Staples,122,82.25,6
+SKU0014,Staples item 0014,Staples,216,154.86,6
+SKU0015,Staples item 0015,Staples,184,129.59,6
+SKU0016,Staples item 0016,Staples,410,322.38,6
+SKU0017,Staples item 0017,Staples,418,320.53,6
+SKU0018,Staples item 0018,Staples,77,51.16,6
+SKU0019,Staples item 0019,Staples,65,45.23,6
+SKU0020,Staples item 0020,Staples,318,242.88,6
+SKU0021,Staples item 0021,Staples,183,134.98,6
+SKU0022,Staples item 0022,Staples,109,71.53,6
+SKU0023,Staples item 0023,Staples,57,37.93,6
+SKU0024,Staples item 0024,Staples,375,276.43,6
+SKU0025,Staples item 0025,Staples,42,33.34,6
+SKU0026,Staples item 0026,Staples,49,35.43,6
+SKU0027,Staples item 0027,Staples,160,115.36,6
+SKU0028,Staples item 0028,Staples,141,100.93,6
+SKU0029,Staples item 0029,Staples,350,234.86,6
+SKU0030,Staples item 0030,Staples,204,141.21,6
+SKU0031,Staples item 0031,Staples,257,171.2,6
+SKU0032,Staples item 0032,Staples,44,32.26,6
+SKU0033,Staples item 0033,Staples,283,197.41,6
+SKU0034,Staples item 0034,Staples,139,95.69,6
+SKU0035,Staples item 0035,Staples,45,32.19,6
+SKU0036,Staples item 0036,Staples,245,191.99,6
+SKU0037,Staples item 0037,Staples,86,65.86,6
+SKU0038,Staples item 0038,Staples,50,38.1,6
+SKU0039,Staples item 0039,Staples,72,48.13,6
+SKU0040,Staples item 0040,Staples,62,45.87,6
+SKU0041,Staples item 0041,Staples,85,65.16,6
+SKU0042,Staples item 0042,Staples,57,37.17,6
+SKU0043,Staples item 0043,Staples,206,137.66,6
+SKU0044,Staples item 0044,Staples,163,110.83,6
+SKU0045,Staples item 0045,Staples,239,160.05,6
+SKU0046,Staples item 0046,Staples,105,72.99,6
+SKU0047,Staples item 0047,Staples,404,279.96,6
+SKU0048,Staples item 0048,Staples,153,114.0,6
+SKU0049,Staples item 0049,Staples,110,87.44,6
+SKU0050,Staples item 0050,Staples,280,201.63,6
+SKU0051,Staples item 0051,Staples,52,40.27,6
+SKU0052,Staples item 0052,Staples,145,107.43,6
+SKU0053,Staples item 0053,Staples,109,76.97,6
+SKU0054,Staples item 0054,Staples,327,234.81,6
+SKU0055,Staples item 0055,Staples,243,187.71,6
+SKU0056,Staples item 0056,Staples,169,113.56,6
+SKU0057,Staples item 0057,Staples,57,44.92,6
+SKU0058,Staples item 0058,Staples,58,38.7,6
+SKU0059,Staples item 0059,Staples,61,40.14,6
+SKU0060,Staples item 0060,Staples,104,72.56,6
+SKU0061,Staples item 0061,Staples,314,206.15,6
+SKU0062,Staples item 0062,Staples,73,53.7,6
+SKU0063,Staples item 0063,Staples,99,72.13,6
+SKU0064,Staples item 0064,Staples,45,35.49,6
+SKU0065,Staples item 0065,Staples,356,283.71,6
+SKU0066,Staples item 0066,Staples,189,144.93,6
+SKU0067,Staples item 0067,Staples,139,108.23,6
+SKU0068,Staples item 0068,Staples,188,129.71,6
+SKU0069,Staples item 0069,Staples,110,75.34,6
+SKU0070,Staples item 0070,Staples,88,62.21,6
+SKU0071,Staples item 0071,Staples,398,313.41,6
+SKU0072,Staples item 0072,Staples,146,113.48,6
+SKU0073,Staples item 0073,Staples,145,108.02,6
+SKU0074,Staples item 0074,Staples,65,49.02,6
+SKU0075,Staples item 0075,Staples,177,117.57,6
+SKU0076,Staples item 0076,Staples,385,258.19,6
+SKU0077,Staples item 0077,Staples,168,128.92,6
+SKU0078,Staples item 0078,Staples,74,54.65,6
+SKU0079,Staples item 0079,Staples,61,44.82,6
+SKU0080,Staples item 0080,Staples,142,108.57,6
+SKU0081,Staples item 0081,Staples,171,135.04,6
+SKU0082,Staples item 0082,Staples,49,36.69,6
+SKU0083,Staples item 0083,Staples,203,142.11,6
+SKU0084,Staples item 0084,Staples,77,54.26,6
+SKU0085,Staples item 0085,Staples,57,45.05,6
+SKU0086,Staples item 0086,Staples,234,171.51,6
+SKU0087,Staples item 0087,Staples,128,90.43,6
+SKU0088,Staples item 0088,Staples,400,267.11,6
+SKU0089,Staples item 0089,Staples,54,39.86,6
+SKU0090,Staples item 0090,Staples,120,92.86,6
+SKU0091,Staples item 0091,Staples,117,81.35,6
+SKU0092,Staples item 0092,Staples,52,41.58,6
+SKU0093,Staples item 0093,Staples,303,201.79,6
+SKU0094,Staples item 0094,Staples,193,128.07,6
+SKU0095,Staples item 0095,Staples,72,48.34,6
+SKU0096,Staples item 0096,Staples,362,270.94,6
+SKU0097,Dairy & Eggs item 0097,Dairy & Eggs,27,20.0,12
+SKU0098,Dairy & Eggs item 0098,Dairy & Eggs,95,62.57,12
+SKU0099,Dairy & Eggs item 0099,Dairy & Eggs,84,63.4,12
+SKU0100,Dairy & Eggs item 0100,Dairy & Eggs,34,22.74,12
+SKU0101,Dairy & Eggs item 0101,Dairy & Eggs,67,52.1,12
+SKU0102,Dairy & Eggs item 0102,Dairy & Eggs,34,23.48,12
+SKU0103,Dairy & Eggs item 0103,Dairy & Eggs,65,42.78,12
+SKU0104,Dairy & Eggs item 0104,Dairy & Eggs,100,75.64,12
+SKU0105,Dairy & Eggs item 0105,Dairy & Eggs,33,26.3,12
+SKU0106,Dairy & Eggs item 0106,Dairy & Eggs,68,50.04,12
+SKU0107,Dairy & Eggs item 0107,Dairy & Eggs,40,29.47,12
+SKU0108,Dairy & Eggs item 0108,Dairy & Eggs,109,73.28,12
+SKU0109,Dairy & Eggs item 0109,Dairy & Eggs,53,35.4,12
+SKU0110,Dairy & Eggs item 0110,Dairy & Eggs,40,28.57,12
+SKU0111,Dairy & Eggs item 0111,Dairy & Eggs,48,34.14,12
+SKU0112,Dairy & Eggs item 0112,Dairy & Eggs,41,26.87,12
+SKU0113,Dairy & Eggs item 0113,Dairy & Eggs,36,26.49,12
+SKU0114,Dairy & Eggs item 0114,Dairy & Eggs,69,51.6,12
+SKU0115,Dairy & Eggs item 0115,Dairy & Eggs,59,42.17,12
+SKU0116,Dairy & Eggs item 0116,Dairy & Eggs,56,42.59,12
+SKU0117,Dairy & Eggs item 0117,Dairy & Eggs,55,40.04,12
+SKU0118,Dairy & Eggs item 0118,Dairy & Eggs,93,67.34,12
+SKU0119,Dairy & Eggs item 0119,Dairy & Eggs,94,61.88,12
+SKU0120,Dairy & Eggs item 0120,Dairy & Eggs,33,23.0,12
+SKU0121,Dairy & Eggs item 0121,Dairy & Eggs,92,71.62,12
+SKU0122,Dairy & Eggs item 0122,Dairy & Eggs,64,42.75,12
+SKU0123,Dairy & Eggs item 0123,Dairy & Eggs,119,91.13,12
+SKU0124,Dairy & Eggs item 0124,Dairy & Eggs,76,53.82,12
+SKU0125,Dairy & Eggs item 0125,Dairy & Eggs,35,25.51,12
+SKU0126,Dairy & Eggs item 0126,Dairy & Eggs,93,74.25,12
+SKU0127,Dairy & Eggs item 0127,Dairy & Eggs,118,79.21,12
+SKU0128,Dairy & Eggs item 0128,Dairy & Eggs,28,21.37,12
+SKU0129,Dairy & Eggs item 0129,Dairy & Eggs,32,21.67,12
+SKU0130,Dairy & Eggs item 0130,Dairy & Eggs,36,24.98,12
+SKU0131,Dairy & Eggs item 0131,Dairy & Eggs,54,35.78,12
+SKU0132,Dairy & Eggs item 0132,Dairy & Eggs,68,50.82,12
+SKU0133,Dairy & Eggs item 0133,Dairy & Eggs,27,19.03,12
+SKU0134,Dairy & Eggs item 0134,Dairy & Eggs,94,67.9,12
+SKU0135,Dairy & Eggs item 0135,Dairy & Eggs,55,43.25,12
+SKU0136,Dairy & Eggs item 0136,Dairy & Eggs,43,31.17,12
+SKU0137,Dairy & Eggs item 0137,Dairy & Eggs,47,37.02,12
+SKU0138,Dairy & Eggs item 0138,Dairy & Eggs,43,29.19,12
+SKU0139,Dairy & Eggs item 0139,Dairy & Eggs,50,34.81,12
+SKU0140,Dairy & Eggs item 0140,Dairy & Eggs,39,29.46,12
+SKU0141,Dairy & Eggs item 0141,Dairy & Eggs,66,47.63,12
+SKU0142,Dairy & Eggs item 0142,Dairy & Eggs,77,61.18,12
+SKU0143,Dairy & Eggs item 0143,Dairy & Eggs,30,22.8,12
+SKU0144,Dairy & Eggs item 0144,Dairy & Eggs,70,55.68,12
+SKU0145,Dairy & Eggs item 0145,Dairy & Eggs,79,60.24,12
+SKU0146,Dairy & Eggs item 0146,Dairy & Eggs,27,20.7,12
+SKU0147,Dairy & Eggs item 0147,Dairy & Eggs,52,41.43,12
+SKU0148,Dairy & Eggs item 0148,Dairy & Eggs,29,21.27,12
+SKU0149,Dairy & Eggs item 0149,Dairy & Eggs,91,59.65,12
+SKU0150,Dairy & Eggs item 0150,Dairy & Eggs,30,22.54,12
+SKU0151,Dairy & Eggs item 0151,Dairy & Eggs,97,73.81,12
+SKU0152,Dairy & Eggs item 0152,Dairy & Eggs,36,26.76,12
+SKU0153,Dairy & Eggs item 0153,Dairy & Eggs,56,42.09,12
+SKU0154,Dairy & Eggs item 0154,Dairy & Eggs,102,76.58,12
+SKU0155,Dairy & Eggs item 0155,Dairy & Eggs,43,33.45,12
+SKU0156,Dairy & Eggs item 0156,Dairy & Eggs,47,32.49,12
+SKU0157,Dairy & Eggs item 0157,Dairy & Eggs,29,20.34,12
+SKU0158,Dairy & Eggs item 0158,Dairy & Eggs,120,83.33,12
+SKU0159,Dairy & Eggs item 0159,Dairy & Eggs,62,49.58,12
+SKU0160,Dairy & Eggs item 0160,Dairy & Eggs,46,36.22,12
+SKU0161,Snacks item 0161,Snacks,27,17.82,24
+SKU0162,Snacks item 0162,Snacks,34,25.34,24
+SKU0163,Snacks item 0163,Snacks,134,102.21,24
+SKU0164,Snacks item 0164,Snacks,113,77.43,24
+SKU0165,Snacks item 0165,Snacks,42,31.98,24
+SKU0166,Snacks item 0166,Snacks,22,15.1,24
+SKU0167,Snacks item 0167,Snacks,107,74.1,24
+SKU0168,Snacks item 0168,Snacks,84,60.12,24
+SKU0169,Snacks item 0169,Snacks,62,47.88,24
+SKU0170,Snacks item 0170,Snacks,17,12.48,24
+SKU0171,Snacks item 0171,Snacks,133,96.68,24
+SKU0172,Snacks item 0172,Snacks,135,89.84,24
+SKU0173,Snacks item 0173,Snacks,12,8.62,24
+SKU0174,Snacks item 0174,Snacks,11,7.33,24
+SKU0175,Snacks item 0175,Snacks,66,44.95,24
+SKU0176,Snacks item 0176,Snacks,31,20.16,24
+SKU0177,Snacks item 0177,Snacks,10,7.26,24
+SKU0178,Snacks item 0178,Snacks,32,24.55,24
+SKU0179,Snacks item 0179,Snacks,24,16.47,24
+SKU0180,Snacks item 0180,Snacks,19,13.29,24
+SKU0181,Snacks item 0181,Snacks,35,26.49,24
+SKU0182,Snacks item 0182,Snacks,15,11.82,24
+SKU0183,Snacks item 0183,Snacks,11,7.33,24
+SKU0184,Snacks item 0184,Snacks,47,34.71,24
+SKU0185,Snacks item 0185,Snacks,101,75.03,24
+SKU0186,Snacks item 0186,Snacks,101,69.5,24
+SKU0187,Snacks item 0187,Snacks,51,40.68,24
+SKU0188,Snacks item 0188,Snacks,24,18.48,24
+SKU0189,Snacks item 0189,Snacks,31,21.63,24
+SKU0190,Snacks item 0190,Snacks,26,16.97,24
+SKU0191,Snacks item 0191,Snacks,68,51.73,24
+SKU0192,Snacks item 0192,Snacks,50,33.45,24
+SKU0193,Snacks item 0193,Snacks,16,11.62,24
+SKU0194,Snacks item 0194,Snacks,10,7.99,24
+SKU0195,Snacks item 0195,Snacks,114,89.15,24
+SKU0196,Snacks item 0196,Snacks,21,13.81,24
+SKU0197,Snacks item 0197,Snacks,60,46.53,24
+SKU0198,Snacks item 0198,Snacks,19,14.84,24
+SKU0199,Snacks item 0199,Snacks,45,31.92,24
+SKU0200,Snacks item 0200,Snacks,46,35.13,24
+SKU0201,Snacks item 0201,Snacks,40,26.07,24
+SKU0202,Snacks item 0202,Snacks,30,19.92,24
+SKU0203,Snacks item 0203,Snacks,64,43.03,24
+SKU0204,Snacks item 0204,Snacks,17,13.24,24
+SKU0205,Snacks item 0205,Snacks,36,27.36,24
+SKU0206,Snacks item 0206,Snacks,41,31.21,24
+SKU0207,Snacks item 0207,Snacks,47,31.29,24
+SKU0208,Snacks item 0208,Snacks,87,57.85,24
+SKU0209,Snacks item 0209,Snacks,11,8.77,24
+SKU0210,Snacks item 0210,Snacks,111,78.72,24
+SKU0211,Snacks item 0211,Snacks,48,34.15,24
+SKU0212,Snacks item 0212,Snacks,35,23.78,24
+SKU0213,Snacks item 0213,Snacks,14,9.44,24
+SKU0214,Snacks item 0214,Snacks,133,91.31,24
+SKU0215,Snacks item 0215,Snacks,109,75.4,24
+SKU0216,Snacks item 0216,Snacks,41,29.53,24
+SKU0217,Snacks item 0217,Snacks,37,29.37,24
+SKU0218,Snacks item 0218,Snacks,13,8.94,24
+SKU0219,Snacks item 0219,Snacks,107,84.02,24
+SKU0220,Snacks item 0220,Snacks,132,87.22,24
+SKU0221,Snacks item 0221,Snacks,45,29.9,24
+SKU0222,Snacks item 0222,Snacks,43,29.02,24
+SKU0223,Snacks item 0223,Snacks,100,73.76,24
+SKU0224,Snacks item 0224,Snacks,27,19.19,24
+SKU0225,Snacks item 0225,Snacks,18,14.24,24
+SKU0226,Snacks item 0226,Snacks,13,8.97,24
+SKU0227,Snacks item 0227,Snacks,31,22.24,24
+SKU0228,Snacks item 0228,Snacks,100,78.12,24
+SKU0229,Snacks item 0229,Snacks,20,13.73,24
+SKU0230,Snacks item 0230,Snacks,111,85.09,24
+SKU0231,Snacks item 0231,Snacks,42,30.68,24
+SKU0232,Snacks item 0232,Snacks,14,11.1,24
+SKU0233,Snacks item 0233,Snacks,16,11.73,24
+SKU0234,Snacks item 0234,Snacks,11,7.35,24
+SKU0235,Snacks item 0235,Snacks,52,37.43,24
+SKU0236,Snacks item 0236,Snacks,17,13.57,24
+SKU0237,Snacks item 0237,Snacks,36,24.23,24
+SKU0238,Snacks item 0238,Snacks,11,7.71,24
+SKU0239,Snacks item 0239,Snacks,76,58.45,24
+SKU0240,Snacks item 0240,Snacks,33,24.61,24
+SKU0241,Snacks item 0241,Snacks,21,13.85,24
+SKU0242,Snacks item 0242,Snacks,15,11.17,24
+SKU0243,Snacks item 0243,Snacks,24,18.21,24
+SKU0244,Snacks item 0244,Snacks,51,36.77,24
+SKU0245,Snacks item 0245,Snacks,16,12.03,24
+SKU0246,Snacks item 0246,Snacks,34,26.65,24
+SKU0247,Snacks item 0247,Snacks,42,31.46,24
+SKU0248,Snacks item 0248,Snacks,27,20.54,24
+SKU0249,Snacks item 0249,Snacks,70,50.84,24
+SKU0250,Snacks item 0250,Snacks,58,40.68,24
+SKU0251,Snacks item 0251,Snacks,14,9.29,24
+SKU0252,Snacks item 0252,Snacks,60,39.18,24
+SKU0253,Snacks item 0253,Snacks,82,63.89,24
+SKU0254,Snacks item 0254,Snacks,14,9.68,24
+SKU0255,Snacks item 0255,Snacks,62,48.77,24
+SKU0256,Snacks item 0256,Snacks,67,53.13,24
+SKU0257,Beverages item 0257,Beverages,76,53.05,12
+SKU0258,Beverages item 0258,Beverages,89,58.16,12
+SKU0259,Beverages item 0259,Beverages,73,52.31,12
+SKU0260,Beverages item 0260,Beverages,35,25.61,12
+SKU0261,Beverages item 0261,Beverages,36,24.72,12
+SKU0262,Beverages item 0262,Beverages,133,105.97,12
+SKU0263,Beverages item 0263,Beverages,108,77.99,12
+SKU0264,Beverages item 0264,Beverages,80,55.47,12
+SKU0265,Beverages item 0265,Beverages,43,29.36,12
+SKU0266,Beverages item 0266,Beverages,23,14.98,12
+SKU0267,Beverages item 0267,Beverages,132,88.54,12
+SKU0268,Beverages item 0268,Beverages,41,32.79,12
+SKU0269,Beverages item 0269,Beverages,45,33.43,12
+SKU0270,Beverages item 0270,Beverages,18,12.07,12
+SKU0271,Beverages item 0271,Beverages,148,110.93,12
+SKU0272,Beverages item 0272,Beverages,24,17.12,12
+SKU0273,Beverages item 0273,Beverages,89,66.56,12
+SKU0274,Beverages item 0274,Beverages,57,37.86,12
+SKU0275,Beverages item 0275,Beverages,34,24.45,12
+SKU0276,Beverages item 0276,Beverages,86,60.46,12
+SKU0277,Beverages item 0277,Beverages,126,89.77,12
+SKU0278,Beverages item 0278,Beverages,120,86.84,12
+SKU0279,Beverages item 0279,Beverages,146,97.0,12
+SKU0280,Beverages item 0280,Beverages,18,11.84,12
+SKU0281,Beverages item 0281,Beverages,112,73.39,12
+SKU0282,Beverages item 0282,Beverages,23,15.46,12
+SKU0283,Beverages item 0283,Beverages,61,47.15,12
+SKU0284,Beverages item 0284,Beverages,101,69.55,12
+SKU0285,Beverages item 0285,Beverages,105,75.57,12
+SKU0286,Beverages item 0286,Beverages,26,19.83,12
+SKU0287,Beverages item 0287,Beverages,24,16.23,12
+SKU0288,Beverages item 0288,Beverages,195,130.76,12
+SKU0289,Beverages item 0289,Beverages,42,32.81,12
+SKU0290,Beverages item 0290,Beverages,25,17.08,12
+SKU0291,Beverages item 0291,Beverages,101,74.23,12
+SKU0292,Beverages item 0292,Beverages,94,61.47,12
+SKU0293,Beverages item 0293,Beverages,53,36.52,12
+SKU0294,Beverages item 0294,Beverages,128,93.98,12
+SKU0295,Beverages item 0295,Beverages,58,40.44,12
+SKU0296,Beverages item 0296,Beverages,18,11.7,12
+SKU0297,Beverages item 0297,Beverages,80,54.06,12
+SKU0298,Beverages item 0298,Beverages,51,40.31,12
+SKU0299,Beverages item 0299,Beverages,68,46.19,12
+SKU0300,Beverages item 0300,Beverages,19,12.94,12
+SKU0301,Beverages item 0301,Beverages,21,16.36,12
+SKU0302,Beverages item 0302,Beverages,17,11.96,12
+SKU0303,Beverages item 0303,Beverages,26,20.36,12
+SKU0304,Beverages item 0304,Beverages,20,13.35,12
+SKU0305,Beverages item 0305,Beverages,136,103.79,12
+SKU0306,Beverages item 0306,Beverages,198,130.01,12
+SKU0307,Beverages item 0307,Beverages,175,128.89,12
+SKU0308,Beverages item 0308,Beverages,189,136.99,12
+SKU0309,Beverages item 0309,Beverages,40,28.39,12
+SKU0310,Beverages item 0310,Beverages,34,23.09,12
+SKU0311,Beverages item 0311,Beverages,69,48.56,12
+SKU0312,Beverages item 0312,Beverages,77,60.75,12
+SKU0313,Beverages item 0313,Beverages,35,25.12,12
+SKU0314,Beverages item 0314,Beverages,83,60.85,12
+SKU0315,Beverages item 0315,Beverages,40,26.57,12
+SKU0316,Beverages item 0316,Beverages,41,27.97,12
+SKU0317,Beverages item 0317,Beverages,29,22.45,12
+SKU0318,Beverages item 0318,Beverages,85,55.92,12
+SKU0319,Beverages item 0319,Beverages,164,120.84,12
+SKU0320,Beverages item 0320,Beverages,87,63.89,12
+SKU0321,Beverages item 0321,Beverages,136,98.53,12
+SKU0322,Beverages item 0322,Beverages,115,80.45,12
+SKU0323,Beverages item 0323,Beverages,65,44.89,12
+SKU0324,Beverages item 0324,Beverages,54,39.45,12
+SKU0325,Beverages item 0325,Beverages,138,93.58,12
+SKU0326,Beverages item 0326,Beverages,40,26.61,12
+SKU0327,Beverages item 0327,Beverages,65,51.83,12
+SKU0328,Beverages item 0328,Beverages,39,27.79,12
+SKU0329,Beverages item 0329,Beverages,131,90.74,12
+SKU0330,Beverages item 0330,Beverages,16,11.65,12
+SKU0331,Beverages item 0331,Beverages,23,17.26,12
+SKU0332,Beverages item 0332,Beverages,17,12.23,12
+SKU0333,Beverages item 0333,Beverages,22,14.92,12
+SKU0334,Beverages item 0334,Beverages,174,123.67,12
+SKU0335,Beverages item 0335,Beverages,18,13.46,12
+SKU0336,Beverages item 0336,Beverages,46,32.87,12
+SKU0337,Beverages item 0337,Beverages,197,156.38,12
+SKU0338,Beverages item 0338,Beverages,33,25.92,12
+SKU0339,Beverages item 0339,Beverages,131,87.46,12
+SKU0340,Beverages item 0340,Beverages,22,16.07,12
+SKU0341,Beverages item 0341,Beverages,42,30.1,12
+SKU0342,Beverages item 0342,Beverages,34,23.07,12
+SKU0343,Beverages item 0343,Beverages,19,14.82,12
+SKU0344,Beverages item 0344,Beverages,188,145.95,12
+SKU0345,Beverages item 0345,Beverages,118,86.36,12
+SKU0346,Beverages item 0346,Beverages,186,140.56,12
+SKU0347,Beverages item 0347,Beverages,41,28.87,12
+SKU0348,Beverages item 0348,Beverages,18,13.81,12
+SKU0349,Beverages item 0349,Beverages,73,47.84,12
+SKU0350,Beverages item 0350,Beverages,188,128.37,12
+SKU0351,Beverages item 0351,Beverages,189,129.55,12
+SKU0352,Beverages item 0352,Beverages,18,12.23,12
+SKU0353,Packaged Food item 0353,Packaged Food,86,63.98,12
+SKU0354,Packaged Food item 0354,Packaged Food,107,83.42,12
+SKU0355,Packaged Food item 0355,Packaged Food,26,17.78,12
+SKU0356,Packaged Food item 0356,Packaged Food,56,42.87,12
+SKU0357,Packaged Food item 0357,Packaged Food,48,35.9,12
+SKU0358,Packaged Food item 0358,Packaged Food,37,28.06,12
+SKU0359,Packaged Food item 0359,Packaged Food,33,21.98,12
+SKU0360,Packaged Food item 0360,Packaged Food,79,56.52,12
+SKU0361,Packaged Food item 0361,Packaged Food,73,52.07,12
+SKU0362,Packaged Food item 0362,Packaged Food,37,27.59,12
+SKU0363,Packaged Food item 0363,Packaged Food,71,55.7,12
+SKU0364,Packaged Food item 0364,Packaged Food,185,138.24,12
+SKU0365,Packaged Food item 0365,Packaged Food,113,87.96,12
+SKU0366,Packaged Food item 0366,Packaged Food,120,90.09,12
+SKU0367,Packaged Food item 0367,Packaged Food,63,48.62,12
+SKU0368,Packaged Food item 0368,Packaged Food,69,47.08,12
+SKU0369,Packaged Food item 0369,Packaged Food,34,25.3,12
+SKU0370,Packaged Food item 0370,Packaged Food,42,28.0,12
+SKU0371,Packaged Food item 0371,Packaged Food,34,23.59,12
+SKU0372,Packaged Food item 0372,Packaged Food,157,118.73,12
+SKU0373,Packaged Food item 0373,Packaged Food,73,49.06,12
+SKU0374,Packaged Food item 0374,Packaged Food,28,20.51,12
+SKU0375,Packaged Food item 0375,Packaged Food,74,56.78,12
+SKU0376,Packaged Food item 0376,Packaged Food,67,51.8,12
+SKU0377,Packaged Food item 0377,Packaged Food,32,23.04,12
+SKU0378,Packaged Food item 0378,Packaged Food,153,106.65,12
+SKU0379,Packaged Food item 0379,Packaged Food,66,45.9,12
+SKU0380,Packaged Food item 0380,Packaged Food,158,124.74,12
+SKU0381,Packaged Food item 0381,Packaged Food,209,167.16,12
+SKU0382,Packaged Food item 0382,Packaged Food,234,179.88,12
+SKU0383,Packaged Food item 0383,Packaged Food,21,15.15,12
+SKU0384,Packaged Food item 0384,Packaged Food,93,68.15,12
+SKU0385,Packaged Food item 0385,Packaged Food,37,28.45,12
+SKU0386,Packaged Food item 0386,Packaged Food,213,166.88,12
+SKU0387,Packaged Food item 0387,Packaged Food,41,30.38,12
+SKU0388,Packaged Food item 0388,Packaged Food,90,62.5,12
+SKU0389,Packaged Food item 0389,Packaged Food,23,18.23,12
+SKU0390,Packaged Food item 0390,Packaged Food,127,86.21,12
+SKU0391,Packaged Food item 0391,Packaged Food,41,32.27,12
+SKU0392,Packaged Food item 0392,Packaged Food,182,124.72,12
+SKU0393,Packaged Food item 0393,Packaged Food,41,29.29,12
+SKU0394,Packaged Food item 0394,Packaged Food,163,124.82,12
+SKU0395,Packaged Food item 0395,Packaged Food,36,23.42,12
+SKU0396,Packaged Food item 0396,Packaged Food,22,14.99,12
+SKU0397,Packaged Food item 0397,Packaged Food,25,17.73,12
+SKU0398,Packaged Food item 0398,Packaged Food,33,22.42,12
+SKU0399,Packaged Food item 0399,Packaged Food,206,153.75,12
+SKU0400,Packaged Food item 0400,Packaged Food,61,43.34,12
+SKU0401,Packaged Food item 0401,Packaged Food,144,109.9,12
+SKU0402,Packaged Food item 0402,Packaged Food,34,23.05,12
+SKU0403,Packaged Food item 0403,Packaged Food,173,136.0,12
+SKU0404,Packaged Food item 0404,Packaged Food,42,28.9,12
+SKU0405,Packaged Food item 0405,Packaged Food,59,40.34,12
+SKU0406,Packaged Food item 0406,Packaged Food,22,14.83,12
+SKU0407,Packaged Food item 0407,Packaged Food,35,27.57,12
+SKU0408,Packaged Food item 0408,Packaged Food,37,24.33,12
+SKU0409,Packaged Food item 0409,Packaged Food,107,81.75,12
+SKU0410,Packaged Food item 0410,Packaged Food,254,192.85,12
+SKU0411,Packaged Food item 0411,Packaged Food,83,63.22,12
+SKU0412,Packaged Food item 0412,Packaged Food,44,29.38,12
+SKU0413,Packaged Food item 0413,Packaged Food,79,58.25,12
+SKU0414,Packaged Food item 0414,Packaged Food,237,162.82,12
+SKU0415,Packaged Food item 0415,Packaged Food,82,55.62,12
+SKU0416,Packaged Food item 0416,Packaged Food,141,111.06,12
+SKU0417,Packaged Food item 0417,Packaged Food,113,81.48,12
+SKU0418,Packaged Food item 0418,Packaged Food,61,47.66,12
+SKU0419,Packaged Food item 0419,Packaged Food,56,44.63,12
+SKU0420,Packaged Food item 0420,Packaged Food,161,112.79,12
+SKU0421,Packaged Food item 0421,Packaged Food,189,123.54,12
+SKU0422,Packaged Food item 0422,Packaged Food,92,66.64,12
+SKU0423,Packaged Food item 0423,Packaged Food,208,136.16,12
+SKU0424,Packaged Food item 0424,Packaged Food,23,17.54,12
+SKU0425,Packaged Food item 0425,Packaged Food,151,118.21,12
+SKU0426,Packaged Food item 0426,Packaged Food,165,113.33,12
+SKU0427,Packaged Food item 0427,Packaged Food,268,202.74,12
+SKU0428,Packaged Food item 0428,Packaged Food,84,60.6,12
+SKU0429,Packaged Food item 0429,Packaged Food,35,27.41,12
+SKU0430,Packaged Food item 0430,Packaged Food,96,64.43,12
+SKU0431,Packaged Food item 0431,Packaged Food,243,170.06,12
+SKU0432,Packaged Food item 0432,Packaged Food,26,17.37,12
+SKU0433,Packaged Food item 0433,Packaged Food,24,16.08,12
+SKU0434,Packaged Food item 0434,Packaged Food,163,121.38,12
+SKU0435,Packaged Food item 0435,Packaged Food,82,62.07,12
+SKU0436,Packaged Food item 0436,Packaged Food,71,47.96,12
+SKU0437,Packaged Food item 0437,Packaged Food,30,20.61,12
+SKU0438,Packaged Food item 0438,Packaged Food,128,99.64,12
+SKU0439,Packaged Food item 0439,Packaged Food,46,31.39,12
+SKU0440,Packaged Food item 0440,Packaged Food,44,32.35,12
+SKU0441,Packaged Food item 0441,Packaged Food,108,80.09,12
+SKU0442,Packaged Food item 0442,Packaged Food,131,98.41,12
+SKU0443,Packaged Food item 0443,Packaged Food,67,47.66,12
+SKU0444,Packaged Food item 0444,Packaged Food,66,50.25,12
+SKU0445,Packaged Food item 0445,Packaged Food,88,67.24,12
+SKU0446,Packaged Food item 0446,Packaged Food,107,84.44,12
+SKU0447,Packaged Food item 0447,Packaged Food,102,77.58,12
+SKU0448,Packaged Food item 0448,Packaged Food,74,58.33,12
+SKU0449,Packaged Food item 0449,Packaged Food,271,194.47,12
+SKU0450,Packaged Food item 0450,Packaged Food,26,16.9,12
+SKU0451,Packaged Food item 0451,Packaged Food,146,95.6,12
+SKU0452,Packaged Food item 0452,Packaged Food,256,172.83,12
+SKU0453,Packaged Food item 0453,Packaged Food,114,81.15,12
+SKU0454,Packaged Food item 0454,Packaged Food,232,168.21,12
+SKU0455,Packaged Food item 0455,Packaged Food,299,204.39,12
+SKU0456,Packaged Food item 0456,Packaged Food,41,30.23,12
+SKU0457,Packaged Food item 0457,Packaged Food,83,61.91,12
+SKU0458,Packaged Food item 0458,Packaged Food,35,25.52,12
+SKU0459,Packaged Food item 0459,Packaged Food,66,52.66,12
+SKU0460,Packaged Food item 0460,Packaged Food,174,120.12,12
+SKU0461,Packaged Food item 0461,Packaged Food,91,66.05,12
+SKU0462,Packaged Food item 0462,Packaged Food,152,106.4,12
+SKU0463,Packaged Food item 0463,Packaged Food,33,25.66,12
+SKU0464,Packaged Food item 0464,Packaged Food,156,114.36,12
+SKU0465,Personal Care item 0465,Personal Care,49,36.67,6
+SKU0466,Personal Care item 0466,Personal Care,35,25.8,6
+SKU0467,Personal Care item 0467,Personal Care,46,34.09,6
+SKU0468,Personal Care item 0468,Personal Care,37,28.51,6
+SKU0469,Personal Care item 0469,Personal Care,50,39.28,6
+SKU0470,Personal Care item 0470,Personal Care,53,39.7,6
+SKU0471,Personal Care item 0471,Personal Care,438,317.16,6
+SKU0472,Personal Care item 0472,Personal Care,83,56.74,6
+SKU0473,Personal Care item 0473,Personal Care,222,144.91,6
+SKU0474,Personal Care item 0474,Personal Care,167,128.01,6
+SKU0475,Personal Care item 0475,Personal Care,40,28.85,6
+SKU0476,Personal Care item 0476,Personal Care,34,23.24,6
+SKU0477,Personal Care item 0477,Personal Care,49,37.91,6
+SKU0478,Personal Care item 0478,Personal Care,410,267.6,6
+SKU0479,Personal Care item 0479,Personal Care,31,23.7,6
+SKU0480,Personal Care item 0480,Personal Care,460,336.97,6
+SKU0481,Personal Care item 0481,Personal Care,169,125.43,6
+SKU0482,Personal Care item 0482,Personal Care,46,35.0,6
+SKU0483,Personal Care item 0483,Personal Care,327,235.72,6
+SKU0484,Personal Care item 0484,Personal Care,459,348.83,6
+SKU0485,Personal Care item 0485,Personal Care,56,40.3,6
+SKU0486,Personal Care item 0486,Personal Care,55,42.84,6
+SKU0487,Personal Care item 0487,Personal Care,59,43.83,6
+SKU0488,Personal Care item 0488,Personal Care,211,168.4,6
+SKU0489,Personal Care item 0489,Personal Care,200,140.19,6
+SKU0490,Personal Care item 0490,Personal Care,250,173.19,6
+SKU0491,Personal Care item 0491,Personal Care,130,100.93,6
+SKU0492,Personal Care item 0492,Personal Care,187,124.8,6
+SKU0493,Personal Care item 0493,Personal Care,45,30.28,6
+SKU0494,Personal Care item 0494,Personal Care,67,44.95,6
+SKU0495,Personal Care item 0495,Personal Care,130,89.95,6
+SKU0496,Personal Care item 0496,Personal Care,86,64.3,6
+SKU0497,Personal Care item 0497,Personal Care,60,43.11,6
+SKU0498,Personal Care item 0498,Personal Care,87,63.47,6
+SKU0499,Personal Care item 0499,Personal Care,128,89.82,6
+SKU0500,Personal Care item 0500,Personal Care,271,214.46,6
+SKU0501,Personal Care item 0501,Personal Care,257,178.03,6
+SKU0502,Personal Care item 0502,Personal Care,410,326.83,6
+SKU0503,Personal Care item 0503,Personal Care,140,94.08,6
+SKU0504,Personal Care item 0504,Personal Care,31,22.25,6
+SKU0505,Personal Care item 0505,Personal Care,116,92.42,6
+SKU0506,Personal Care item 0506,Personal Care,35,27.71,6
+SKU0507,Personal Care item 0507,Personal Care,39,27.83,6
+SKU0508,Personal Care item 0508,Personal Care,461,317.55,6
+SKU0509,Personal Care item 0509,Personal Care,106,73.34,6
+SKU0510,Personal Care item 0510,Personal Care,134,106.73,6
+SKU0511,Personal Care item 0511,Personal Care,33,23.39,6
+SKU0512,Personal Care item 0512,Personal Care,50,37.56,6
+SKU0513,Personal Care item 0513,Personal Care,80,60.6,6
+SKU0514,Personal Care item 0514,Personal Care,330,242.81,6
+SKU0515,Personal Care item 0515,Personal Care,79,51.81,6
+SKU0516,Personal Care item 0516,Personal Care,59,44.96,6
+SKU0517,Personal Care item 0517,Personal Care,419,310.47,6
+SKU0518,Personal Care item 0518,Personal Care,490,343.6,6
+SKU0519,Personal Care item 0519,Personal Care,134,90.68,6
+SKU0520,Personal Care item 0520,Personal Care,408,281.39,6
+SKU0521,Personal Care item 0521,Personal Care,59,40.77,6
+SKU0522,Personal Care item 0522,Personal Care,52,36.75,6
+SKU0523,Personal Care item 0523,Personal Care,75,49.76,6
+SKU0524,Personal Care item 0524,Personal Care,252,201.25,6
+SKU0525,Personal Care item 0525,Personal Care,134,93.42,6
+SKU0526,Personal Care item 0526,Personal Care,323,253.34,6
+SKU0527,Personal Care item 0527,Personal Care,290,201.92,6
+SKU0528,Personal Care item 0528,Personal Care,492,376.63,6
+SKU0529,Personal Care item 0529,Personal Care,33,25.26,6
+SKU0530,Personal Care item 0530,Personal Care,334,222.0,6
+SKU0531,Personal Care item 0531,Personal Care,34,24.39,6
+SKU0532,Personal Care item 0532,Personal Care,99,77.41,6
+SKU0533,Personal Care item 0533,Personal Care,99,69.22,6
+SKU0534,Personal Care item 0534,Personal Care,62,44.97,6
+SKU0535,Personal Care item 0535,Personal Care,147,104.67,6
+SKU0536,Personal Care item 0536,Personal Care,459,352.38,6
+SKU0537,Personal Care item 0537,Personal Care,45,32.8,6
+SKU0538,Personal Care item 0538,Personal Care,155,106.88,6
+SKU0539,Personal Care item 0539,Personal Care,147,111.45,6
+SKU0540,Personal Care item 0540,Personal Care,298,196.72,6
+SKU0541,Personal Care item 0541,Personal Care,194,129.55,6
+SKU0542,Personal Care item 0542,Personal Care,51,35.62,6
+SKU0543,Personal Care item 0543,Personal Care,104,70.04,6
+SKU0544,Personal Care item 0544,Personal Care,108,84.34,6
+SKU0545,Personal Care item 0545,Personal Care,38,25.35,6
+SKU0546,Personal Care item 0546,Personal Care,73,51.34,6
+SKU0547,Personal Care item 0547,Personal Care,51,40.02,6
+SKU0548,Personal Care item 0548,Personal Care,36,23.61,6
+SKU0549,Personal Care item 0549,Personal Care,190,126.18,6
+SKU0550,Personal Care item 0550,Personal Care,353,236.68,6
+SKU0551,Personal Care item 0551,Personal Care,136,94.46,6
+SKU0552,Personal Care item 0552,Personal Care,61,43.18,6
+SKU0553,Personal Care item 0553,Personal Care,175,123.94,6
+SKU0554,Personal Care item 0554,Personal Care,263,185.9,6
+SKU0555,Personal Care item 0555,Personal Care,130,102.24,6
+SKU0556,Personal Care item 0556,Personal Care,100,75.47,6
+SKU0557,Personal Care item 0557,Personal Care,39,28.64,6
+SKU0558,Personal Care item 0558,Personal Care,125,94.81,6
+SKU0559,Personal Care item 0559,Personal Care,168,128.22,6
+SKU0560,Personal Care item 0560,Personal Care,33,24.2,6
+SKU0561,Personal Care item 0561,Personal Care,186,132.62,6
+SKU0562,Personal Care item 0562,Personal Care,217,147.7,6
+SKU0563,Personal Care item 0563,Personal Care,258,175.43,6
+SKU0564,Personal Care item 0564,Personal Care,220,163.15,6
+SKU0565,Personal Care item 0565,Personal Care,34,25.82,6
+SKU0566,Personal Care item 0566,Personal Care,234,185.41,6
+SKU0567,Personal Care item 0567,Personal Care,118,84.42,6
+SKU0568,Personal Care item 0568,Personal Care,101,74.71,6
+SKU0569,Personal Care item 0569,Personal Care,37,26.18,6
+SKU0570,Personal Care item 0570,Personal Care,67,45.3,6
+SKU0571,Personal Care item 0571,Personal Care,398,260.65,6
+SKU0572,Personal Care item 0572,Personal Care,38,26.2,6
+SKU0573,Personal Care item 0573,Personal Care,52,38.27,6
+SKU0574,Personal Care item 0574,Personal Care,87,67.34,6
+SKU0575,Personal Care item 0575,Personal Care,209,163.07,6
+SKU0576,Personal Care item 0576,Personal Care,36,24.32,6
+SKU0577,Household item 0577,Household,75,56.89,6
+SKU0578,Household item 0578,Household,245,162.52,6
+SKU0579,Household item 0579,Household,255,174.73,6
+SKU0580,Household item 0580,Household,225,162.75,6
+SKU0581,Household item 0581,Household,55,42.6,6
+SKU0582,Household item 0582,Household,274,205.44,6
+SKU0583,Household item 0583,Household,99,69.79,6
+SKU0584,Household item 0584,Household,81,56.36,6
+SKU0585,Household item 0585,Household,55,42.94,6
+SKU0586,Household item 0586,Household,180,139.89,6
+SKU0587,Household item 0587,Household,41,26.94,6
+SKU0588,Household item 0588,Household,44,33.54,6
+SKU0589,Household item 0589,Household,206,145.0,6
+SKU0590,Household item 0590,Household,343,236.2,6
+SKU0591,Household item 0591,Household,133,98.35,6
+SKU0592,Household item 0592,Household,277,213.53,6
+SKU0593,Household item 0593,Household,76,53.16,6
+SKU0594,Household item 0594,Household,331,235.85,6
+SKU0595,Household item 0595,Household,50,34.28,6
+SKU0596,Household item 0596,Household,302,201.91,6
+SKU0597,Household item 0597,Household,49,38.47,6
+SKU0598,Household item 0598,Household,179,133.31,6
+SKU0599,Household item 0599,Household,190,140.21,6
+SKU0600,Household item 0600,Household,319,235.46,6
+SKU0601,Household item 0601,Household,206,164.73,6
+SKU0602,Household item 0602,Household,129,93.16,6
+SKU0603,Household item 0603,Household,96,70.79,6
+SKU0604,Household item 0604,Household,191,142.53,6
+SKU0605,Household item 0605,Household,128,94.84,6
+SKU0606,Household item 0606,Household,126,98.4,6
+SKU0607,Household item 0607,Household,145,99.07,6
+SKU0608,Household item 0608,Household,145,107.11,6
+SKU0609,Household item 0609,Household,261,197.97,6
+SKU0610,Household item 0610,Household,45,30.22,6
+SKU0611,Household item 0611,Household,310,224.99,6
+SKU0612,Household item 0612,Household,83,64.11,6
+SKU0613,Household item 0613,Household,228,151.99,6
+SKU0614,Household item 0614,Household,96,63.13,6
+SKU0615,Household item 0615,Household,124,90.87,6
+SKU0616,Household item 0616,Household,118,77.3,6
+SKU0617,Household item 0617,Household,242,167.36,6
+SKU0618,Household item 0618,Household,305,222.61,6
+SKU0619,Household item 0619,Household,99,66.12,6
+SKU0620,Household item 0620,Household,246,165.28,6
+SKU0621,Household item 0621,Household,64,43.17,6
+SKU0622,Household item 0622,Household,156,122.75,6
+SKU0623,Household item 0623,Household,283,219.14,6
+SKU0624,Household item 0624,Household,160,120.57,6
+SKU0625,Household item 0625,Household,142,108.95,6
+SKU0626,Household item 0626,Household,121,87.86,6
+SKU0627,Household item 0627,Household,69,50.31,6
+SKU0628,Household item 0628,Household,58,40.48,6
+SKU0629,Household item 0629,Household,118,88.09,6
+SKU0630,Household item 0630,Household,180,117.68,6
+SKU0631,Household item 0631,Household,43,31.93,6
+SKU0632,Household item 0632,Household,123,91.09,6
+SKU0633,Household item 0633,Household,50,37.41,6
+SKU0634,Household item 0634,Household,134,102.2,6
+SKU0635,Household item 0635,Household,153,115.44,6
+SKU0636,Household item 0636,Household,298,194.86,6
+SKU0637,Household item 0637,Household,61,39.69,6
+SKU0638,Household item 0638,Household,57,40.91,6
+SKU0639,Household item 0639,Household,278,207.91,6
+SKU0640,Household item 0640,Household,290,192.36,6
+SKU0641,Household item 0641,Household,314,223.47,6
+SKU0642,Household item 0642,Household,205,134.22,6
+SKU0643,Household item 0643,Household,66,49.49,6
+SKU0644,Household item 0644,Household,236,170.85,6
+SKU0645,Household item 0645,Household,117,79.52,6
+SKU0646,Household item 0646,Household,283,221.2,6
+SKU0647,Household item 0647,Household,302,222.18,6
+SKU0648,Household item 0648,Household,84,58.24,6
+SKU0649,Household item 0649,Household,117,91.63,6
+SKU0650,Household item 0650,Household,101,72.69,6
+SKU0651,Household item 0651,Household,62,46.96,6
+SKU0652,Household item 0652,Household,260,180.35,6
+SKU0653,Household item 0653,Household,226,169.43,6
+SKU0654,Household item 0654,Household,100,77.21,6
+SKU0655,Household item 0655,Household,299,212.04,6
+SKU0656,Household item 0656,Household,65,50.45,6
+SKU0657,Household item 0657,Household,68,49.21,6
+SKU0658,Household item 0658,Household,47,34.6,6
+SKU0659,Household item 0659,Household,106,75.24,6
+SKU0660,Household item 0660,Household,119,85.78,6
+SKU0661,Household item 0661,Household,84,64.69,6
+SKU0662,Household item 0662,Household,142,98.38,6
+SKU0663,Household item 0663,Household,172,118.38,6
+SKU0664,Household item 0664,Household,91,71.1,6
+SKU0665,Household item 0665,Household,57,44.06,6
+SKU0666,Household item 0666,Household,264,198.87,6
+SKU0667,Household item 0667,Household,233,176.25,6
+SKU0668,Household item 0668,Household,66,44.59,6
+SKU0669,Household item 0669,Household,68,46.75,6
+SKU0670,Household item 0670,Household,65,47.16,6
+SKU0671,Household item 0671,Household,134,97.4,6
+SKU0672,Household item 0672,Household,97,65.49,6
+SKU0673,Baby Care item 0673,Baby Care,119,84.37,4
+SKU0674,Baby Care item 0674,Baby Care,166,121.72,4
+SKU0675,Baby Care item 0675,Baby Care,231,156.44,4
+SKU0676,Baby Care item 0676,Baby Care,293,194.54,4
+SKU0677,Baby Care item 0677,Baby Care,432,304.16,4
+SKU0678,Baby Care item 0678,Baby Care,132,95.64,4
+SKU0679,Baby Care item 0679,Baby Care,397,307.92,4
+SKU0680,Baby Care item 0680,Baby Care,462,360.57,4
+SKU0681,Baby Care item 0681,Baby Care,264,197.45,4
+SKU0682,Baby Care item 0682,Baby Care,172,113.67,4
+SKU0683,Baby Care item 0683,Baby Care,360,279.42,4
+SKU0684,Baby Care item 0684,Baby Care,464,363.36,4
+SKU0685,Baby Care item 0685,Baby Care,186,139.0,4
+SKU0686,Baby Care item 0686,Baby Care,119,79.44,4
+SKU0687,Baby Care item 0687,Baby Care,185,126.26,4
+SKU0688,Baby Care item 0688,Baby Care,272,214.95,4
+SKU0689,Baby Care item 0689,Baby Care,105,79.9,4
+SKU0690,Baby Care item 0690,Baby Care,296,220.23,4
+SKU0691,Baby Care item 0691,Baby Care,437,349.48,4
+SKU0692,Baby Care item 0692,Baby Care,306,204.36,4
+SKU0693,Baby Care item 0693,Baby Care,403,273.06,4
+SKU0694,Baby Care item 0694,Baby Care,540,407.17,4
+SKU0695,Baby Care item 0695,Baby Care,283,195.94,4
+SKU0696,Baby Care item 0696,Baby Care,598,414.52,4
+SKU0697,Baby Care item 0697,Baby Care,639,509.36,4
+SKU0698,Baby Care item 0698,Baby Care,141,108.83,4
+SKU0699,Baby Care item 0699,Baby Care,227,163.31,4
+SKU0700,Baby Care item 0700,Baby Care,337,251.9,4
+SKU0701,Baby Care item 0701,Baby Care,99,76.04,4
+SKU0702,Baby Care item 0702,Baby Care,149,101.53,4
+SKU0703,Baby Care item 0703,Baby Care,103,78.81,4
+SKU0704,Baby Care item 0704,Baby Care,218,168.35,4
+SKU0705,Baby Care item 0705,Baby Care,618,462.96,4
+SKU0706,Baby Care item 0706,Baby Care,230,163.8,4
+SKU0707,Baby Care item 0707,Baby Care,111,79.06,4
+SKU0708,Baby Care item 0708,Baby Care,282,222.67,4
+SKU0709,Baby Care item 0709,Baby Care,230,150.2,4
+SKU0710,Baby Care item 0710,Baby Care,140,96.77,4
+SKU0711,Baby Care item 0711,Baby Care,90,60.69,4
+SKU0712,Baby Care item 0712,Baby Care,177,129.61,4
+SKU0713,Baby Care item 0713,Baby Care,621,413.74,4
+SKU0714,Baby Care item 0714,Baby Care,674,500.55,4
+SKU0715,Baby Care item 0715,Baby Care,108,85.99,4
+SKU0716,Baby Care item 0716,Baby Care,213,150.72,4
+SKU0717,Baby Care item 0717,Baby Care,696,491.98,4
+SKU0718,Baby Care item 0718,Baby Care,101,79.63,4
+SKU0719,Baby Care item 0719,Baby Care,122,89.06,4
+SKU0720,Baby Care item 0720,Baby Care,124,85.14,4
+SKU0721,Stationery & Electronics item 0721,Stationery & Electronics,911,728.72,1
+SKU0722,Stationery & Electronics item 0722,Stationery & Electronics,790,520.61,1
+SKU0723,Stationery & Electronics item 0723,Stationery & Electronics,556,391.86,1
+SKU0724,Stationery & Electronics item 0724,Stationery & Electronics,117,85.93,1
+SKU0725,Stationery & Electronics item 0725,Stationery & Electronics,345,240.89,1
+SKU0726,Stationery & Electronics item 0726,Stationery & Electronics,52,41.5,1
+SKU0727,Stationery & Electronics item 0727,Stationery & Electronics,100,69.25,1
+SKU0728,Stationery & Electronics item 0728,Stationery & Electronics,1314,1042.86,1
+SKU0729,Stationery & Electronics item 0729,Stationery & Electronics,1202,807.97,1
+SKU0730,Stationery & Electronics item 0730,Stationery & Electronics,198,133.36,1
+SKU0731,Stationery & Electronics item 0731,Stationery & Electronics,2110,1623.83,1
+SKU0732,Stationery & Electronics item 0732,Stationery & Electronics,565,389.04,1
+SKU0733,Stationery & Electronics item 0733,Stationery & Electronics,160,117.77,1
+SKU0734,Stationery & Electronics item 0734,Stationery & Electronics,718,480.51,1
+SKU0735,Stationery & Electronics item 0735,Stationery & Electronics,1433,1072.01,1
+SKU0736,Stationery & Electronics item 0736,Stationery & Electronics,1799,1334.93,1
+SKU0737,Stationery & Electronics item 0737,Stationery & Electronics,598,394.65,1
+SKU0738,Stationery & Electronics item 0738,Stationery & Electronics,473,318.83,1
+SKU0739,Stationery & Electronics item 0739,Stationery & Electronics,1447,1007.74,1
+SKU0740,Stationery & Electronics item 0740,Stationery & Electronics,347,259.65,1
+SKU0741,Stationery & Electronics item 0741,Stationery & Electronics,75,58.08,1
+SKU0742,Stationery & Electronics item 0742,Stationery & Electronics,1059,701.77,1
+SKU0743,Stationery & Electronics item 0743,Stationery & Electronics,79,52.29,1
+SKU0744,Stationery & Electronics item 0744,Stationery & Electronics,1907,1457.54,1
+SKU0745,Stationery & Electronics item 0745,Stationery & Electronics,911,721.71,1
+SKU0746,Stationery & Electronics item 0746,Stationery & Electronics,131,92.88,1
+SKU0747,Stationery & Electronics item 0747,Stationery & Electronics,517,360.41,1
+SKU0748,Stationery & Electronics item 0748,Stationery & Electronics,1689,1250.47,1
+SKU0749,Stationery & Electronics item 0749,Stationery & Electronics,65,44.73,1
+SKU0750,Stationery & Electronics item 0750,Stationery & Electronics,901,669.14,1
+SKU0751,Stationery & Electronics item 0751,Stationery & Electronics,675,477.2,1
+SKU0752,Stationery & Electronics item 0752,Stationery & Electronics,312,237.88,1
+SKU0753,Stationery & Electronics item 0753,Stationery & Electronics,694,546.73,1
+SKU0754,Stationery & Electronics item 0754,Stationery & Electronics,75,56.05,1
+SKU0755,Stationery & Electronics item 0755,Stationery & Electronics,380,282.19,1
+SKU0756,Stationery & Electronics item 0756,Stationery & Electronics,151,111.69,1
+SKU0757,Stationery & Electronics item 0757,Stationery & Electronics,1857,1311.21,1
+SKU0758,Stationery & Electronics item 0758,Stationery & Electronics,105,79.77,1
+SKU0759,Stationery & Electronics item 0759,Stationery & Electronics,2589,1999.65,1
+SKU0760,Stationery & Electronics item 0760,Stationery & Electronics,2048,1434.88,1
+SKU0761,Stationery & Electronics item 0761,Stationery & Electronics,149,101.81,1
+SKU0762,Stationery & Electronics item 0762,Stationery & Electronics,1223,934.55,1
+SKU0763,Stationery & Electronics item 0763,Stationery & Electronics,320,234.25,1
+SKU0764,Stationery & Electronics item 0764,Stationery & Electronics,2127,1653.83,1
+SKU0765,Stationery & Electronics item 0765,Stationery & Electronics,61,40.41,1
+SKU0766,Stationery & Electronics item 0766,Stationery & Electronics,100,79.3,1
+SKU0767,Stationery & Electronics item 0767,Stationery & Electronics,1127,840.9,1
+SKU0768,Stationery & Electronics item 0768,Stationery & Electronics,705,477.99,1
+SKU0769,Stationery & Electronics item 0769,Stationery & Electronics,142,107.45,1
+SKU0770,Stationery & Electronics item 0770,Stationery & Electronics,666,448.83,1
+SKU0771,Stationery & Electronics item 0771,Stationery & Electronics,153,103.17,1
+SKU0772,Stationery & Electronics item 0772,Stationery & Electronics,321,217.82,1
+SKU0773,Stationery & Electronics item 0773,Stationery & Electronics,85,64.03,1
+SKU0774,Stationery & Electronics item 0774,Stationery & Electronics,2001,1330.16,1
+SKU0775,Stationery & Electronics item 0775,Stationery & Electronics,1128,875.85,1
+SKU0776,Stationery & Electronics item 0776,Stationery & Electronics,234,162.75,1
+SKU0777,Stationery & Electronics item 0777,Stationery & Electronics,65,50.31,1
+SKU0778,Stationery & Electronics item 0778,Stationery & Electronics,922,718.02,1
+SKU0779,Stationery & Electronics item 0779,Stationery & Electronics,580,407.79,1
+SKU0780,Stationery & Electronics item 0780,Stationery & Electronics,194,128.14,1
+SKU0781,Stationery & Electronics item 0781,Stationery & Electronics,179,142.72,1
+SKU0782,Stationery & Electronics item 0782,Stationery & Electronics,934,691.27,1
+SKU0783,Stationery & Electronics item 0783,Stationery & Electronics,108,71.44,1
+SKU0784,Stationery & Electronics item 0784,Stationery & Electronics,783,592.43,1
+SKU0785,Stationery & Electronics item 0785,Stationery & Electronics,59,46.02,1
+SKU0786,Stationery & Electronics item 0786,Stationery & Electronics,399,315.43,1
+SKU0787,Stationery & Electronics item 0787,Stationery & Electronics,102,67.18,1
+SKU0788,Stationery & Electronics item 0788,Stationery & Electronics,1720,1154.97,1
+SKU0789,Stationery & Electronics item 0789,Stationery & Electronics,56,41.05,1
+SKU0790,Stationery & Electronics item 0790,Stationery & Electronics,245,179.65,1
+SKU0791,Stationery & Electronics item 0791,Stationery & Electronics,2269,1734.03,1
+SKU0792,Stationery & Electronics item 0792,Stationery & Electronics,714,563.51,1
+SKU0793,Stationery & Electronics item 0793,Stationery & Electronics,65,43.32,1
+SKU0794,Stationery & Electronics item 0794,Stationery & Electronics,883,678.67,1
+SKU0795,Stationery & Electronics item 0795,Stationery & Electronics,1069,751.74,1
+SKU0796,Stationery & Electronics item 0796,Stationery & Electronics,194,134.08,1
+SKU0797,Stationery & Electronics item 0797,Stationery & Electronics,863,578.94,1
+SKU0798,Stationery & Electronics item 0798,Stationery & Electronics,111,82.94,1
+SKU0799,Stationery & Electronics item 0799,Stationery & Electronics,79,57.49,1
+SKU0800,Stationery & Electronics item 0800,Stationery & Electronics,86,68.21,1

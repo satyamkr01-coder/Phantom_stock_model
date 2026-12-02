@@ -1,0 +1,26 @@
+store_id,store_name,city,city_tier,format,size_sqft,lead_time_days
+S01,Mumbai Supermarket 01,Mumbai,1,Supermarket,23589,2
+S02,Delhi Supermarket 02,Delhi,1,Supermarket,26809,2
+S03,Bengaluru Express 03,Bengaluru,1,Express,4495,2
+S04,Hyderabad Express 04,Hyderabad,1,Express,3522,1
+S05,Chennai Supermarket 05,Chennai,1,Supermarket,21982,3
+S06,Kolkata Supermarket 06,Kolkata,1,Supermarket,13148,3
+S07,Pune Express 07,Pune,1,Express,6224,1
+S08,Ahmedabad Express 08,Ahmedabad,1,Express,5342,1
+S09,Jaipur Supermarket 09,Jaipur,2,Supermarket,25645,3
+S10,Lucknow Supermarket 10,Lucknow,2,Supermarket,18381,1
+S11,Indore Hypermarket 11,Indore,2,Hypermarket,59267,2
+S12,Nagpur Hypermarket 12,Nagpur,2,Hypermarket,57328,3
+S13,Kochi Express 13,Kochi,2,Express,6002,3
+S14,Coimbatore Express 14,Coimbatore,2,Express,3375,2
+S15,Bhopal Supermarket 15,Bhopal,2,Supermarket,20400,2
+S16,Vadodara Supermarket 16,Vadodara,2,Supermarket,12788,2
+S17,Chandigarh Supermarket 17,Chandigarh,2,Supermarket,14777,3
+S18,Visakhapatnam Supermarket 18,Visakhapatnam,2,Supermarket,24294,3
+S19,Siliguri Express 19,Siliguri,3,Express,5851,2
+S20,Guntur Hypermarket 20,Guntur,3,Hypermarket,59187,2
+S21,Mysuru Hypermarket 21,Mysuru,3,Hypermarket,43145,3
+S22,Raipur Express 22,Raipur,3,Express,4167,1
+S23,Warangal Hypermarket 23,Warangal,3,Hypermarket,46738,3
+S24,Bareilly Supermarket 24,Bareilly,3,Supermarket,15410,2
+S25,Dehradun Supermarket 25,Dehradun,3,Supermarket,14338,3
