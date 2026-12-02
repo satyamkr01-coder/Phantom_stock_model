@@ -1,0 +1,35 @@
+{
+    "threshold": 0.7147,
+    "top_k": 20,
+    "features": [
+        "zero_streak",
+        "vel_14d",
+        "weekday_vel",
+        "poisson_score",
+        "flatline_days",
+        "system_stock",
+        "stock_adjustment",
+        "stock_to_vel",
+        "discount_pct",
+        "is_holiday",
+        "lead_time_days",
+        "unit_price",
+        "case_pack",
+        "day_of_week",
+        "month",
+        "city_tier",
+        "format",
+        "category"
+    ],
+    "cat_cols": [
+        "city_tier",
+        "format",
+        "category"
+    ],
+    "metrics": {
+        "pr_auc": 0.9183,
+        "roc_auc": 0.9568,
+        "recall_at_20": 0.9909,
+        "precision_at_5": 0.6056
+    }
+}
